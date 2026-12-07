@@ -4,13 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Life</title>
+    <title>Welcome to Game Of Life!</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
-    <canvas id="display"></canvas>
-    <script src="script.js" type="module"></script>
+<body id="index">
+    <button id="launch-btn">Launch Game of life!</button>
+    <script>
+        document.querySelector("button#launch-btn").addEventListener("click", ()=>{
+            setTimeout(()=>{
+                window.location.href = "life.html";
+            }, 1000)
+        });
+    </script>
 </body>
 
 </html>

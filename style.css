@@ -8,3 +8,30 @@ body {
 body::-webkit-scrollbar {
     display: none;
 }
+
+body#index {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(45deg, rgb(17, 43, 62), rgb(0, 220, 150));
+}
+
+button#launch-btn {
+    padding: 25px;
+    font-size: 20px;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 0 20px;
+    background: radial-gradient(white, gray);
+    transition: all 0.5s ease;
+}
+
+button#launch-btn:hover {
+    transform: rotateZ(360deg) scale(2);
+}
+
+button#launch-btn:active {
+    color: red;
+    transition: none;
+}
